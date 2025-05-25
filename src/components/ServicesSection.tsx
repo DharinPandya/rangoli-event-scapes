@@ -11,7 +11,7 @@ const ServicesSection = () => {
       features: ["Mandap & Stage Design", "Traditional Catering", "Ritual Coordination", "Bridal Makeup"],
       icon: "💐",
       color: "bg-gradient-to-br from-red-50 to-red-100",
-      image: "https://images.unsplash.com/photo-1649972904349-6e44c42644a7?w=400&h=250&fit=crop"
+      image: "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=400&h=250&fit=crop"
     },
     {
       title: "Family Functions",
@@ -19,7 +19,7 @@ const ServicesSection = () => {
       features: ["Haldi & Mehendi", "Engagement Parties", "Baby Showers", "Anniversary Celebrations"],
       icon: "🎉",
       color: "bg-gradient-to-br from-yellow-50 to-yellow-100",
-      image: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=400&h=250&fit=crop"
+      image: "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=400&h=250&fit=crop"
     },
     {
       title: "Cultural Events",
@@ -27,7 +27,7 @@ const ServicesSection = () => {
       features: ["Diwali Celebrations", "Navratri Events", "Cultural Programs", "Community Gatherings"],
       icon: "🪔",
       color: "bg-gradient-to-br from-orange-50 to-orange-100",
-      image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=250&fit=crop"
+      image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400&h=250&fit=crop"
     },
     {
       title: "Corporate Events",
@@ -35,7 +35,7 @@ const ServicesSection = () => {
       features: ["Launch Events", "Awards Ceremonies", "Cultural Programs", "Team Celebrations"],
       icon: "🏢",
       color: "bg-gradient-to-br from-amber-50 to-amber-100",
-      image: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=400&h=250&fit=crop"
+      image: "https://images.unsplash.com/photo-1511578314322-379afb476865?w=400&h=250&fit=crop"
     }
   ];
 
@@ -91,42 +91,42 @@ const ServicesSection = () => {
           ))}
         </div>
 
-        {/* Gallery Section */}
+        {/* Enhanced Gallery Section with Indian Wedding Images */}
         <div className="mb-12">
           <h3 className="text-3xl font-bold text-maroon-900 text-center mb-8">Our Work Gallery</h3>
           <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4">
             <div className="col-span-1 md:col-span-2 row-span-2">
               <img 
-                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop" 
-                alt="Wedding ceremony"
+                src="https://images.unsplash.com/photo-1585792180666-f7347c490ee2?w=600&h=400&fit=crop" 
+                alt="Traditional Indian wedding ceremony with bride and groom"
                 className="w-full h-full object-cover rounded-lg shadow-lg"
               />
             </div>
             <div>
               <img 
-                src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=300&h=200&fit=crop" 
-                alt="Traditional decorations"
+                src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=300&h=200&fit=crop" 
+                alt="Beautiful mandap decoration with flowers"
                 className="w-full h-48 object-cover rounded-lg shadow-lg"
               />
             </div>
             <div>
               <img 
-                src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=300&h=200&fit=crop" 
-                alt="Cultural event"
+                src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=300&h=200&fit=crop" 
+                alt="Haldi ceremony traditional setup"
                 className="w-full h-48 object-cover rounded-lg shadow-lg"
               />
             </div>
             <div>
               <img 
-                src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=300&h=200&fit=crop" 
-                alt="Event planning"
+                src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=300&h=200&fit=crop" 
+                alt="Traditional Indian wedding decorations"
                 className="w-full h-48 object-cover rounded-lg shadow-lg"
               />
             </div>
             <div>
               <img 
-                src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=300&h=200&fit=crop" 
-                alt="Celebration setup"
+                src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=300&h=200&fit=crop" 
+                alt="Indian wedding celebration with family"
                 className="w-full h-48 object-cover rounded-lg shadow-lg"
               />
             </div>
