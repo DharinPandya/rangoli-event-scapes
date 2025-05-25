@@ -1,3 +1,4 @@
+
 import { useState } from 'react';
 import { Menu, X, Phone, Mail } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -8,7 +9,7 @@ const Header = () => {
   const navItems = [
     { name: 'Home', href: '#home' },
     { name: 'Services', href: '#services' },
-    { name: 'Gallery', href: '#gallery' },
+    { name: 'Reviews', href: '#reviews' },
     { name: 'About', href: '#about' },
     { name: 'Contact', href: '#contact' }
   ];
@@ -40,8 +41,23 @@ const Header = () => {
           <div className="flex justify-between items-center py-4">
             {/* Logo */}
             <div className="flex items-center space-x-3">
-              <div className="w-12 h-12 bg-gradient-traditional rounded-full flex items-center justify-center">
-                <span className="text-white font-bold text-xl">🪷</span>
+              {/* Tree Logo */}
+              <div className="relative">
+                <svg width="60" height="60" viewBox="0 0 60 60" className="drop-shadow-lg">
+                  {/* Tree trunk/wood base */}
+                  <rect x="22" y="45" width="16" height="12" fill="#8B4513" rx="2"/>
+                  
+                  {/* Tree layers */}
+                  <ellipse cx="30" cy="40" rx="18" ry="8" fill="#228B22"/>
+                  <ellipse cx="30" cy="32" rx="15" ry="7" fill="#32CD32"/>
+                  <ellipse cx="30" cy="24" rx="12" ry="6" fill="#00FF00"/>
+                  
+                  {/* AMI text on tree */}
+                  <text x="30" y="30" textAnchor="middle" fill="white" fontSize="8" fontWeight="bold" fontFamily="serif">AMI</text>
+                  
+                  {/* EVENTS text on wood */}
+                  <text x="30" y="53" textAnchor="middle" fill="white" fontSize="6" fontWeight="bold" fontFamily="serif">EVENTS</text>
+                </svg>
               </div>
               <div>
                 <h1 className="text-2xl font-bold text-maroon-900">Ami Events</h1>
@@ -49,34 +65,51 @@ const Header = () => {
               </div>
             </div>
 
-            {/* Navigation */}
-            <nav className="hidden md:block">
-              <ul className="flex space-x-8">
-                {navItems.map((item) => (
-                  <li key={item.name}>
-                    <a href={item.href} className="hover:text-gold-600">{item.name}</a>
-                  </li>
-                ))}
-              </ul>
+            {/* Desktop Navigation */}
+            <nav className="hidden md:flex items-center space-x-8">
+              {navItems.map((item) => (
+                <a
+                  key={item.name}
+                  href={item.href}
+                  className="text-maroon-800 hover:text-gold-600 font-medium transition-colors duration-300 relative group"
+                >
+                  {item.name}
+                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gold-500 transition-all duration-300 group-hover:w-full"></span>
+                </a>
+              ))}
+              <Button className="bg-gradient-traditional hover:shadow-lg transition-all duration-300">
+                Get Quote
+              </Button>
             </nav>
 
             {/* Mobile Menu Button */}
-            <button className="md:hidden" onClick={() => setIsMenuOpen(!isMenuOpen)}>
+            <button
+              className="md:hidden text-maroon-900"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+            >
               {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
           </div>
 
           {/* Mobile Navigation */}
           {isMenuOpen && (
-            <div className="md:hidden bg-white py-2">
-              <nav>
-                <ul className="flex flex-col space-y-4">
-                  {navItems.map((item) => (
-                    <li key={item.name}>
-                      <a href={item.href} className="block py-2 px-4 hover:bg-gold-100 text-maroon-900">{item.name}</a>
-                    </li>
-                  ))}
-                </ul>
+            <div className="md:hidden bg-white border-t border-gold-200 py-4 animate-fade-in">
+              <nav className="flex flex-col space-y-4">
+                {navItems.map((item) => (
+                  <a
+                    key={item.name}
+                    href={item.href}
+                    className="text-maroon-800 hover:text-gold-600 font-medium transition-colors duration-300 px-4 py-2"
+                    onClick={() => setIsMenuOpen(false)}
+                  >
+                    {item.name}
+                  </a>
+                ))}
+                <div className="px-4">
+                  <Button className="w-full bg-gradient-traditional">
+                    Get Quote
+                  </Button>
+                </div>
               </nav>
             </div>
           )}
