@@ -21,6 +21,16 @@ const HeroSection = () => {
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background with Traditional Pattern */}
       <div className="absolute inset-0 bg-gradient-to-br from-red-900 via-red-800 to-yellow-600"></div>
+      
+      {/* Hero Background Images */}
+      <div className="absolute inset-0 opacity-20">
+        <img 
+          src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=800&fit=crop" 
+          alt="Traditional Indian celebration" 
+          className="w-full h-full object-cover"
+        />
+      </div>
+      
       <div 
         className="absolute inset-0 opacity-10"
         style={{

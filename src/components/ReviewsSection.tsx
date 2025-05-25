@@ -10,42 +10,48 @@ const ReviewsSection = () => {
       event: "Traditional Wedding",
       rating: 5,
       review: "Ami Events made our dream wedding come true! Every ritual was perfectly executed with such attention to detail. The mandap decoration was breathtaking and our guests are still talking about how beautiful everything was.",
-      location: "Mumbai"
+      location: "Mumbai",
+      image: "https://images.unsplash.com/photo-1649972904349-6e44c42644a7?w=100&h=100&fit=crop&crop=face"
     },
     {
       name: "Sunita Patel",
       event: "Diwali Celebration",
       rating: 5,
       review: "Outstanding service for our community Diwali celebration! They managed 500+ guests flawlessly and the traditional decorations were absolutely stunning. Highly recommend for any cultural event.",
-      location: "Ahmedabad"
+      location: "Ahmedabad",
+      image: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=100&h=100&fit=crop&crop=face"
     },
     {
       name: "Vikram & Meera Gupta",
       event: "25th Anniversary",
       rating: 5,
       review: "Ami Events helped us celebrate our silver jubilee in the most beautiful way. They understood our vision perfectly and created an elegant celebration that honored our journey together.",
-      location: "Delhi"
+      location: "Delhi",
+      image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=100&h=100&fit=crop&crop=face"
     },
     {
       name: "Ravi Kumar",
       event: "Corporate Diwali Event",
       rating: 5,
       review: "Professional and culturally authentic! They organized our company's Diwali celebration and seamlessly blended traditional elements with corporate requirements. Excellent team to work with.",
-      location: "Bangalore"
+      location: "Bangalore",
+      image: "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=100&h=100&fit=crop&crop=face"
     },
     {
       name: "Anita & Suresh Joshi",
       event: "Haldi Ceremony",
       rating: 5,
       review: "The haldi ceremony was absolutely perfect! From the floral decorations to the traditional setup, everything was executed beautifully. Our families were so impressed with the arrangements.",
-      location: "Pune"
+      location: "Pune",
+      image: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=100&h=100&fit=crop&crop=face"
     },
     {
       name: "Deepika Reddy",
       event: "Baby Shower",
       rating: 5,
       review: "Such a wonderful experience! They created the most beautiful traditional baby shower with modern touches. Every detail was thoughtfully planned and executed to perfection.",
-      location: "Hyderabad"
+      location: "Hyderabad",
+      image: "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=100&h=100&fit=crop&crop=face"
     }
   ];
 
@@ -95,8 +101,17 @@ const ReviewsSection = () => {
                 </p>
                 
                 <div className="border-t border-gold-200 pt-4">
-                  <div className="font-semibold text-maroon-900 mb-1">{review.name}</div>
-                  <div className="text-sm text-gold-600 mb-1">{review.event}</div>
+                  <div className="flex items-center mb-2">
+                    <img 
+                      src={review.image} 
+                      alt={review.name}
+                      className="w-12 h-12 rounded-full object-cover mr-3"
+                    />
+                    <div>
+                      <div className="font-semibold text-maroon-900">{review.name}</div>
+                      <div className="text-sm text-gold-600">{review.event}</div>
+                    </div>
+                  </div>
                   <div className="text-xs text-maroon-600">{review.location}</div>
                 </div>
               </CardContent>

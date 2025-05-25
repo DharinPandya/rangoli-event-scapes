@@ -1,3 +1,4 @@
+
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
 import { Award, Heart, Star, Users } from 'lucide-react';
@@ -47,6 +48,15 @@ const AboutSection = () => {
               and customs. We ensure that every ritual, every decoration, and every moment reflects 
               the beauty and sanctity of your heritage while creating memories that last a lifetime.
             </p>
+
+            {/* Team Image */}
+            <div className="mb-8">
+              <img 
+                src="https://images.unsplash.com/photo-1649972904349-6e44c42644a7?w=500&h=300&fit=crop" 
+                alt="Our team at work"
+                className="w-full h-64 object-cover rounded-lg shadow-lg"
+              />
+            </div>
 
             {/* Stats */}
             <div className="grid grid-cols-2 gap-6 mb-8">
