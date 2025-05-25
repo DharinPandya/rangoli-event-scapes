@@ -14,10 +14,26 @@ const Header = () => {
     { name: 'Contact', href: '#contact' }
   ];
 
+  const handleGetQuote = () => {
+    // Scroll to contact section
+    const contactSection = document.getElementById('contact');
+    if (contactSection) {
+      contactSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  const handleNavClick = (href: string) => {
+    setIsMenuOpen(false);
+    const element = document.getElementById(href.replace('#', ''));
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <>
       {/* Top Bar */}
-      <div className="bg-maroon-900 text-gold-100 py-2 px-4">
+      <div className="bg-red-900 text-yellow-100 py-2 px-4">
         <div className="container mx-auto flex justify-between items-center text-sm">
           <div className="flex items-center space-x-6">
             <div className="flex items-center space-x-2">
@@ -60,31 +76,34 @@ const Header = () => {
                 </svg>
               </div>
               <div>
-                <h1 className="text-2xl font-bold text-maroon-900">Ami Events</h1>
-                <p className="text-sm text-gold-600">Traditional Indian Celebrations</p>
+                <h1 className="text-2xl font-bold text-red-900">Ami Events</h1>
+                <p className="text-sm text-yellow-600">Traditional Indian Celebrations</p>
               </div>
             </div>
 
             {/* Desktop Navigation */}
             <nav className="hidden md:flex items-center space-x-8">
               {navItems.map((item) => (
-                <a
+                <button
                   key={item.name}
-                  href={item.href}
-                  className="text-maroon-800 hover:text-gold-600 font-medium transition-colors duration-300 relative group"
+                  onClick={() => handleNavClick(item.href)}
+                  className="text-red-800 hover:text-yellow-600 font-medium transition-colors duration-300 relative group"
                 >
                   {item.name}
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gold-500 transition-all duration-300 group-hover:w-full"></span>
-                </a>
+                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-yellow-500 transition-all duration-300 group-hover:w-full"></span>
+                </button>
               ))}
-              <Button className="bg-gradient-traditional hover:shadow-lg transition-all duration-300">
+              <Button 
+                onClick={handleGetQuote}
+                className="bg-gradient-to-r from-red-700 to-red-900 hover:from-red-800 hover:to-red-950 text-white px-6 py-2 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+              >
                 Get Quote
               </Button>
             </nav>
 
             {/* Mobile Menu Button */}
             <button
-              className="md:hidden text-maroon-900"
+              className="md:hidden text-red-900 p-2 rounded-lg hover:bg-gray-100 transition-colors"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
             >
               {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -93,20 +112,22 @@ const Header = () => {
 
           {/* Mobile Navigation */}
           {isMenuOpen && (
-            <div className="md:hidden bg-white border-t border-gold-200 py-4 animate-fade-in">
+            <div className="md:hidden bg-white border-t border-yellow-200 py-4 shadow-lg">
               <nav className="flex flex-col space-y-4">
                 {navItems.map((item) => (
-                  <a
+                  <button
                     key={item.name}
-                    href={item.href}
-                    className="text-maroon-800 hover:text-gold-600 font-medium transition-colors duration-300 px-4 py-2"
-                    onClick={() => setIsMenuOpen(false)}
+                    onClick={() => handleNavClick(item.href)}
+                    className="text-red-800 hover:text-yellow-600 font-medium transition-colors duration-300 px-4 py-2 text-left"
                   >
                     {item.name}
-                  </a>
+                  </button>
                 ))}
                 <div className="px-4">
-                  <Button className="w-full bg-gradient-traditional">
+                  <Button 
+                    onClick={handleGetQuote}
+                    className="w-full bg-gradient-to-r from-red-700 to-red-900 hover:from-red-800 hover:to-red-950 text-white py-2 rounded-lg shadow-lg transition-all duration-300"
+                  >
                     Get Quote
                   </Button>
                 </div>

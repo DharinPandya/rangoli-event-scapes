@@ -1,12 +1,26 @@
 
 import { Button } from '@/components/ui/button';
-import { Sparkles, Calendar, Users } from 'lucide-react';
+import { Sparkles, Calendar, Users, ArrowRight, Play } from 'lucide-react';
 
 const HeroSection = () => {
+  const handlePlanEvent = () => {
+    const contactSection = document.getElementById('contact');
+    if (contactSection) {
+      contactSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  const handleViewGallery = () => {
+    const servicesSection = document.getElementById('services');
+    if (servicesSection) {
+      servicesSection.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background with Traditional Pattern */}
-      <div className="absolute inset-0 bg-gradient-to-br from-maroon-900 via-maroon-800 to-gold-600"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-red-900 via-red-800 to-yellow-600"></div>
       <div 
         className="absolute inset-0 opacity-10"
         style={{
@@ -15,13 +29,13 @@ const HeroSection = () => {
       ></div>
 
       {/* Floating Elements */}
-      <div className="absolute top-20 left-10 text-gold-300 animate-bounce">
+      <div className="absolute top-20 left-10 text-yellow-300 animate-bounce">
         <Sparkles className="w-8 h-8" />
       </div>
-      <div className="absolute bottom-20 right-10 text-gold-300 animate-pulse">
+      <div className="absolute bottom-20 right-10 text-yellow-300 animate-pulse">
         🪷
       </div>
-      <div className="absolute top-1/3 right-20 text-gold-300 animate-bounce" style={{ animationDelay: '2s' }}>
+      <div className="absolute top-1/3 right-20 text-yellow-300 animate-bounce" style={{ animationDelay: '2s' }}>
         ✨
       </div>
 
@@ -30,12 +44,12 @@ const HeroSection = () => {
           {/* Main Heading */}
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
             Celebrating
-            <span className="block text-gold-300">Indian Traditions</span>
+            <span className="block text-yellow-300">Indian Traditions</span>
             <span className="block text-3xl md:text-4xl font-normal mt-2">with Elegance & Grace</span>
           </h1>
 
           {/* Subtitle */}
-          <p className="text-xl md:text-2xl text-gold-100 mb-8 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-xl md:text-2xl text-yellow-100 mb-8 max-w-3xl mx-auto leading-relaxed">
             From grand weddings to intimate family celebrations, we create unforgettable moments 
             that honor your heritage and exceed your dreams.
           </p>
@@ -43,16 +57,20 @@ const HeroSection = () => {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
             <Button 
+              onClick={handlePlanEvent}
               size="lg" 
-              className="bg-white text-maroon-900 hover:bg-gold-50 text-lg px-8 py-4 shadow-xl transition-all duration-300 hover:scale-105"
+              className="bg-white text-red-900 hover:bg-yellow-50 text-lg px-8 py-4 shadow-xl transition-all duration-300 hover:scale-105 group"
             >
               Plan Your Event
+              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>
             <Button 
+              onClick={handleViewGallery}
               variant="outline" 
               size="lg"
-              className="border-2 border-white text-white hover:bg-white hover:text-maroon-900 text-lg px-8 py-4 transition-all duration-300"
+              className="border-2 border-white text-white hover:bg-white hover:text-red-900 text-lg px-8 py-4 transition-all duration-300 group"
             >
+              <Play className="mr-2 w-5 h-5 group-hover:scale-110 transition-transform" />
               View Gallery
             </Button>
           </div>
@@ -61,24 +79,24 @@ const HeroSection = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-2xl mx-auto">
             <div className="text-center">
               <div className="flex justify-center items-center mb-2">
-                <Calendar className="w-6 h-6 text-gold-300 mr-2" />
+                <Calendar className="w-6 h-6 text-yellow-300 mr-2" />
                 <span className="text-3xl font-bold text-white">500+</span>
               </div>
-              <p className="text-gold-100">Events Organized</p>
+              <p className="text-yellow-100">Events Organized</p>
             </div>
             <div className="text-center">
               <div className="flex justify-center items-center mb-2">
-                <Users className="w-6 h-6 text-gold-300 mr-2" />
+                <Users className="w-6 h-6 text-yellow-300 mr-2" />
                 <span className="text-3xl font-bold text-white">15+</span>
               </div>
-              <p className="text-gold-100">Years Experience</p>
+              <p className="text-yellow-100">Years Experience</p>
             </div>
             <div className="text-center">
               <div className="flex justify-center items-center mb-2">
-                <Sparkles className="w-6 h-6 text-gold-300 mr-2" />
+                <Sparkles className="w-6 h-6 text-yellow-300 mr-2" />
                 <span className="text-3xl font-bold text-white">100%</span>
               </div>
-              <p className="text-gold-100">Happy Families</p>
+              <p className="text-yellow-100">Happy Families</p>
             </div>
           </div>
         </div>
