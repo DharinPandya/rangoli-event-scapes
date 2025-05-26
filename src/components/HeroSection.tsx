@@ -18,7 +18,7 @@ const HeroSection = () => {
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden ">
       {/* Background with Traditional Pattern */}
       <div className="absolute inset-0 bg-gradient-to-br from-red-900 via-red-800 to-yellow-600"></div>
       
@@ -27,7 +27,7 @@ const HeroSection = () => {
         <img 
           src="/1.jpeg" 
           alt="Traditional Indian celebration" 
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover "
           style={{ filter: 'blur(3px)' }}
         />
       </div>
@@ -113,9 +113,9 @@ const HeroSection = () => {
       </div>
 
       {/* Decorative Bottom Wave */}
-      <div className="absolute bottom-0 left-0 right-0">
+      <div className="absolute bottom-0 left-0 right-0 ">
         <svg viewBox="0 0 1200 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M0 120L50 105C100 90 200 60 300 45C400 30 500 30 600 37.5C700 45 800 60 900 67.5C1000 75 1100 75 1150 75L1200 75V120H1150C1100 120 1000 120 900 120C800 120 700 120 600 120C500 120 400 120 300 120C200 120 100 120 50 120H0Z" fill="white"/>
+          <path d="M0 120L50 105C100 90 200 60 300 45C400 30 500 30 600 37.5C700 45 800 60 900 67.5C1000 75 1100 75 1150 75L1200 75V120H1150C1100 120 1000 120 900 120C800 120 700 120 600 120C500 120 400 120 300 120C200 120 100 120 50 120H0Z" fill="rgba(255, 251, 235)"/>
         </svg>
       </div>
     </section>
