@@ -22,21 +22,12 @@ const HeroSection = () => {
       {/* Background with Traditional Pattern */}
       <div className="absolute inset-0 bg-gradient-to-br from-red-900 via-red-800 to-yellow-600"></div>
       
-      {/* Hero Background Images - Traditional Indian Wedding */}
-      <div className="absolute inset-0 opacity-30">
-        <img 
-          src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=1200&h=800&fit=crop" 
-          alt="Traditional Indian wedding ceremony with mandap" 
-          className="w-full h-full object-cover"
-        />
-      </div>
-      
-      {/* Additional overlay with traditional wedding elements */}
+      {/* Hero Background Images */}
       <div className="absolute inset-0 opacity-20">
         <img 
-          src="https://images.unsplash.com/photo-1585792180666-f7347c490ee2?w=1200&h=800&fit=crop" 
-          alt="Indian bride and groom in traditional attire" 
-          className="w-full h-full object-cover mix-blend-multiply"
+          src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=800&fit=crop" 
+          alt="Traditional Indian celebration" 
+          className="w-full h-full object-cover"
         />
       </div>
       

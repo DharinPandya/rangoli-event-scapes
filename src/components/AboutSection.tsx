@@ -49,22 +49,13 @@ const AboutSection = () => {
               the beauty and sanctity of your heritage while creating memories that last a lifetime.
             </p>
 
-            {/* Enhanced Team Images Section */}
-            <div className="mb-8 grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div>
-                <img 
-                  src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=400&h=250&fit=crop" 
-                  alt="Our team setting up traditional mandap decoration"
-                  className="w-full h-48 object-cover rounded-lg shadow-lg"
-                />
-              </div>
-              <div>
-                <img 
-                  src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=400&h=250&fit=crop" 
-                  alt="Traditional wedding ceremony coordination"
-                  className="w-full h-48 object-cover rounded-lg shadow-lg"
-                />
-              </div>
+            {/* Team Image */}
+            <div className="mb-8">
+              <img 
+                src="https://images.unsplash.com/photo-1649972904349-6e44c42644a7?w=500&h=300&fit=crop" 
+                alt="Our team at work"
+                className="w-full h-64 object-cover rounded-lg shadow-lg"
+              />
             </div>
 
             {/* Stats */}
