@@ -112,7 +112,6 @@ const ReviewsSection = () => {
                       <div className="text-sm text-gold-600">{review.event}</div>
                     </div>
                   </div>
-                  <div className="text-xs text-maroon-600">{review.location}</div>
                 </div>
               </CardContent>
             </Card>
@@ -126,9 +125,6 @@ const ReviewsSection = () => {
               Join hundreds of satisfied families who trusted us with their most precious moments.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="bg-gradient-traditional text-white px-6 py-3 rounded-lg hover:shadow-lg transition-all duration-300">
-                Share Your Review
-              </button>
               <button className="border-2 border-maroon-300 text-maroon-800 px-6 py-3 rounded-lg hover:bg-maroon-50 transition-all duration-300">
                 View More Reviews
               </button>

@@ -17,7 +17,7 @@ const AboutSection = () => {
     },
     {
       title: 'Excellence',
-      description: 'With over 15 years of experience, we deliver flawless execution and unparalleled service.',
+      description: 'With over 17 years of experience, we deliver flawless execution and unparalleled service.',
       icon: <Star className="w-8 h-8 text-gold-500" />
     },
     {
@@ -40,7 +40,7 @@ const AboutSection = () => {
             </h2>
             <p className="text-lg text-maroon-700 mb-6 leading-relaxed">
               At Ami Events, we believe every celebration is a story waiting to be told. 
-              With over 15 years of experience in Indian traditional event management, we have 
+              With over 17 years of experience in Indian traditional event management, we have 
               mastered the art of blending cultural authenticity with modern elegance.
             </p>
             <p className="text-maroon-700 mb-8 leading-relaxed">
@@ -52,7 +52,7 @@ const AboutSection = () => {
             {/* Team Image */}
             <div className="mb-8">
               <img 
-                src="https://images.unsplash.com/photo-1649972904349-6e44c42644a7?w=500&h=300&fit=crop" 
+                src="7.jpg" 
                 alt="Our team at work"
                 className="w-full h-64 object-cover rounded-lg shadow-lg"
               />
@@ -61,11 +61,11 @@ const AboutSection = () => {
             {/* Stats */}
             <div className="grid grid-cols-2 gap-6 mb-8">
               <div className="text-center p-4 bg-gradient-warm rounded-lg">
-                <div className="text-3xl font-bold text-maroon-900">500+</div>
+                <div className="text-3xl font-bold text-maroon-900">2000+</div>
                 <div className="text-maroon-700">Events Organized</div>
               </div>
               <div className="text-center p-4 bg-gradient-warm rounded-lg">
-                <div className="text-3xl font-bold text-maroon-900">15+</div>
+                <div className="text-3xl font-bold text-maroon-900">17+</div>
                 <div className="text-maroon-700">Years Experience</div>
               </div>
             </div>

@@ -11,7 +11,7 @@ const ServicesSection = () => {
       features: ["Mandap & Stage Design", "Traditional Catering", "Ritual Coordination", "Bridal Makeup"],
       icon: "💐",
       color: "bg-gradient-to-br from-red-50 to-red-100",
-      image: "https://images.unsplash.com/photo-1649972904349-6e44c42644a7?w=400&h=250&fit=crop"
+      image: "8.avif"
     },
     {
       title: "Family Functions",
@@ -19,7 +19,7 @@ const ServicesSection = () => {
       features: ["Haldi & Mehendi", "Engagement Parties", "Baby Showers", "Anniversary Celebrations"],
       icon: "🎉",
       color: "bg-gradient-to-br from-yellow-50 to-yellow-100",
-      image: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=400&h=250&fit=crop"
+      image: "9.jpg"
     },
     {
       title: "Cultural Events",
@@ -27,7 +27,7 @@ const ServicesSection = () => {
       features: ["Diwali Celebrations", "Navratri Events", "Cultural Programs", "Community Gatherings"],
       icon: "🪔",
       color: "bg-gradient-to-br from-orange-50 to-orange-100",
-      image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=250&fit=crop"
+      image: "10.jpg"
     },
     {
       title: "Corporate Events",
@@ -35,7 +35,7 @@ const ServicesSection = () => {
       features: ["Launch Events", "Awards Ceremonies", "Cultural Programs", "Team Celebrations"],
       icon: "🏢",
       color: "bg-gradient-to-br from-amber-50 to-amber-100",
-      image: "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=400&h=250&fit=crop"
+      image: "11.jpg"
     }
   ];
 
@@ -97,35 +97,35 @@ const ServicesSection = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4">
             <div className="col-span-1 md:col-span-2 row-span-2">
               <img 
-                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop" 
+                src="/7.jpg" 
                 alt="Wedding ceremony"
                 className="w-full h-full object-cover rounded-lg shadow-lg"
               />
             </div>
             <div>
               <img 
-                src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=300&h=200&fit=crop" 
+                src="3.jpg" 
                 alt="Traditional decorations"
                 className="w-full h-48 object-cover rounded-lg shadow-lg"
               />
             </div>
             <div>
               <img 
-                src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=300&h=200&fit=crop" 
+                src="4.jpg" 
                 alt="Cultural event"
                 className="w-full h-48 object-cover rounded-lg shadow-lg"
               />
             </div>
             <div>
               <img 
-                src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=300&h=200&fit=crop" 
+                src="5.jpg" 
                 alt="Event planning"
                 className="w-full h-48 object-cover rounded-lg shadow-lg"
               />
             </div>
             <div>
               <img 
-                src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=300&h=200&fit=crop" 
+                src="6.jpg" 
                 alt="Celebration setup"
                 className="w-full h-48 object-cover rounded-lg shadow-lg"
               />

@@ -38,11 +38,11 @@ const Header = () => {
           <div className="flex items-center space-x-6">
             <div className="flex items-center space-x-2">
               <Phone className="w-4 h-4" />
-              <span>+91 9876543210</span>
+              <span>+91 9879183435</span>
             </div>
             <div className="flex items-center space-x-2">
               <Mail className="w-4 h-4" />
-              <span>events@amievents.com</span>
+              <span>amievents2131@gmail.com</span>
             </div>
           </div>
           <div className="hidden md:block">
@@ -58,27 +58,13 @@ const Header = () => {
             {/* Logo */}
             <div className="flex items-center space-x-3">
               {/* Tree Logo */}
-              <div className="relative">
-                <svg width="60" height="60" viewBox="0 0 60 60" className="drop-shadow-lg">
-                  {/* Tree trunk/wood base */}
-                  <rect x="22" y="45" width="16" height="12" fill="#8B4513" rx="2"/>
-                  
-                  {/* Tree layers */}
-                  <ellipse cx="30" cy="40" rx="18" ry="8" fill="#228B22"/>
-                  <ellipse cx="30" cy="32" rx="15" ry="7" fill="#32CD32"/>
-                  <ellipse cx="30" cy="24" rx="12" ry="6" fill="#00FF00"/>
-                  
-                  {/* AMI text on tree */}
-                  <text x="30" y="30" textAnchor="middle" fill="white" fontSize="8" fontWeight="bold" fontFamily="serif">AMI</text>
-                  
-                  {/* EVENTS text on wood */}
-                  <text x="30" y="53" textAnchor="middle" fill="white" fontSize="6" fontWeight="bold" fontFamily="serif">EVENTS</text>
-                </svg>
-              </div>
-              <div>
-                <h1 className="text-2xl font-bold text-red-900">Ami Events</h1>
-                <p className="text-sm text-yellow-600">Traditional Indian Celebrations</p>
-              </div>
+              <div className="w-10 h-10 rounded-full flex items-center justify-center">
+                <img 
+                  src="/2.webp" 
+                  alt="Ami Events Logo" 
+                  className="w-8 h-8 object-cover"
+                />
+                </div>
             </div>
 
             {/* Desktop Navigation */}

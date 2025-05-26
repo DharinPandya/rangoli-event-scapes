@@ -23,11 +23,12 @@ const HeroSection = () => {
       <div className="absolute inset-0 bg-gradient-to-br from-red-900 via-red-800 to-yellow-600"></div>
       
       {/* Hero Background Images */}
-      <div className="absolute inset-0 opacity-20">
+      <div className="absolute inset-0 opacity-30">
         <img 
-          src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200&h=800&fit=crop" 
+          src="/1.jpeg" 
           alt="Traditional Indian celebration" 
           className="w-full h-full object-cover"
+          style={{ filter: 'blur(3px)' }}
         />
       </div>
       
@@ -76,12 +77,11 @@ const HeroSection = () => {
             </Button>
             <Button 
               onClick={handleViewGallery}
-              variant="outline" 
-              size="lg"
-              className="border-2 border-white text-white hover:bg-white hover:text-red-900 text-lg px-8 py-4 transition-all duration-300 group"
+              size="lg" 
+              className="bg-white text-red-900 hover:bg-yellow-50 text-lg px-8 py-4 shadow-xl transition-all duration-300 hover:scale-105 group"
             >
-              <Play className="mr-2 w-5 h-5 group-hover:scale-110 transition-transform" />
               View Gallery
+              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Button>
           </div>
 
@@ -90,14 +90,14 @@ const HeroSection = () => {
             <div className="text-center">
               <div className="flex justify-center items-center mb-2">
                 <Calendar className="w-6 h-6 text-yellow-300 mr-2" />
-                <span className="text-3xl font-bold text-white">500+</span>
+                <span className="text-3xl font-bold text-white">2000+</span>
               </div>
               <p className="text-yellow-100">Events Organized</p>
             </div>
             <div className="text-center">
               <div className="flex justify-center items-center mb-2">
                 <Users className="w-6 h-6 text-yellow-300 mr-2" />
-                <span className="text-3xl font-bold text-white">15+</span>
+                <span className="text-3xl font-bold text-white">17+</span>
               </div>
               <p className="text-yellow-100">Years Experience</p>
             </div>

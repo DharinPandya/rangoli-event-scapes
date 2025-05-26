@@ -15,34 +15,34 @@ const ContactSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div className="">
           {/* Contact Form */}
-          <div className="bg-white rounded-2xl shadow-xl p-8">
+          {/* <div className="bg-white rounded-2xl shadow-xl p-8">
             <h3 className="text-2xl font-bold text-red-900 mb-6">Get Your Quote</h3>
             <form className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">First Name</label>
-                  <input 
-                    type="text" 
+                  <input
+                    type="text"
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                     placeholder="Enter your first name"
                   />
                 </div>
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
-                  <input 
-                    type="text" 
+                  <input
+                    type="text"
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                     placeholder="Enter your last name"
                   />
                 </div>
               </div>
-              
+
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-2">Email</label>
-                <input 
-                  type="email" 
+                <input
+                  type="email"
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                   placeholder="Enter your email"
                 />
@@ -50,8 +50,8 @@ const ContactSection = () => {
 
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-2">Phone</label>
-                <input 
-                  type="tel" 
+                <input
+                  type="tel"
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                   placeholder="Enter your phone number"
                 />
@@ -72,7 +72,7 @@ const ContactSection = () => {
 
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-2">Message</label>
-                <textarea 
+                <textarea
                   rows={4}
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent"
                   placeholder="Tell us about your event requirements..."
@@ -83,13 +83,13 @@ const ContactSection = () => {
                 Send Message
               </Button>
             </form>
-          </div>
+          </div> */}
 
           {/* Contact Information */}
           <div className="space-y-8">
             <div className="bg-white rounded-2xl shadow-xl p-8">
               <h3 className="text-2xl font-bold text-red-900 mb-6">Contact Information</h3>
-              
+
               <div className="space-y-6">
                 <div className="flex items-start space-x-4">
                   <div className="bg-red-100 p-3 rounded-lg">
@@ -97,8 +97,8 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900">Phone</h4>
-                    <p className="text-gray-600">+91 9876543210</p>
-                    <p className="text-gray-600">+91 9876543211</p>
+                    <p className="text-gray-600">+91 9879183435</p>
+                    <p className="text-gray-600">+91 9998844011</p>
                   </div>
                 </div>
 
@@ -108,8 +108,7 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900">Email</h4>
-                    <p className="text-gray-600">events@amievents.com</p>
-                    <p className="text-gray-600">info@amievents.com</p>
+                    <p className="text-gray-600">amievents2131@gmail.com</p>
                   </div>
                 </div>
 
@@ -119,7 +118,7 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900">Address</h4>
-                    <p className="text-gray-600">123 Event Street, Mumbai,<br />Maharashtra 400001, India</p>
+                    <p className="text-gray-600">20,Suramya gold,Nr. Sola bhagwat main gate<br />Ahmedabad,Gujrat, India-380060</p>
                   </div>
                 </div>
 
@@ -129,7 +128,7 @@ const ContactSection = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900">Business Hours</h4>
-                    <p className="text-gray-600">Mon - Sat: 9:00 AM - 8:00 PM</p>
+                    <p className="text-gray-600">Mon - Sat: 10:00 AM - 8:00 PM</p>
                     <p className="text-gray-600">Sunday: 10:00 AM - 6:00 PM</p>
                   </div>
                 </div>
@@ -141,11 +140,11 @@ const ContactSection = () => {
               <ul className="space-y-3">
                 <li className="flex items-center space-x-2">
                   <span className="w-2 h-2 bg-yellow-300 rounded-full"></span>
-                  <span>15+ years of experience</span>
+                  <span>17+ years of experience</span>
                 </li>
                 <li className="flex items-center space-x-2">
                   <span className="w-2 h-2 bg-yellow-300 rounded-full"></span>
-                  <span>500+ successful events</span>
+                  <span>2000+ successful events</span>
                 </li>
                 <li className="flex items-center space-x-2">
                   <span className="w-2 h-2 bg-yellow-300 rounded-full"></span>
