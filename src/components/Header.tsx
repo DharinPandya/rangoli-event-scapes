@@ -51,7 +51,7 @@ const Header = () => {
       </div>
 
       {/* Main Header */}
-      <header className="bg-white shadow-lg sticky top-0 z-50">
+      <header className="bg-white/50 dark:bg-black/30 backdrop-blur-md shadow-lg sticky top-0 z-50 transition-colors duration-300">
         <div className="container mx-auto px-4">
           <div className="flex justify-between items-center py-4">
             {/* Logo */}
@@ -61,7 +61,7 @@ const Header = () => {
                 <img 
                   src="/2.webp" 
                   alt="Ami Events Logo" 
-                  className="w-8 h-8 object-cover"
+                  className="w-8 h-8 object-cover rounded-full"
                 />
                 </div>
             </div>
@@ -72,7 +72,7 @@ const Header = () => {
                 <button
                   key={item.name}
                   onClick={() => handleNavClick(item.href)}
-                  className="text-red-800 hover:text-yellow-600 font-medium transition-colors duration-300 relative group"
+                  className="text-black hover:text-yellow-600 font-medium transition-colors duration-300 relative group"
                 >
                   {item.name}
                   <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-yellow-500 transition-all duration-300 group-hover:w-full"></span>
@@ -80,7 +80,7 @@ const Header = () => {
               ))}
               <Button 
                 onClick={handleGetQuote}
-                className="bg-gradient-to-r from-red-700 to-red-900 hover:from-red-800 hover:to-red-950 text-white px-6 py-2 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+                className="bg-gradient-to-r from-yellow-500 to-pink-500 hover:from-yellow-600 hover:to-pink-600 text-white px-10 py-2 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 "
               >
                 Get Quote
               </Button>
