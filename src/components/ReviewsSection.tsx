@@ -1,4 +1,3 @@
-
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent } from '@/components/ui/card';
 import { Star, Quote } from 'lucide-react';
@@ -60,22 +59,22 @@ const ReviewsSection = () => {
       <Star
         key={index}
         className={`w-4 h-4 ${
-          index < rating ? 'text-gold-500 fill-current' : 'text-gray-300'
+          index < rating ? 'text-yellow-400 fill-current' : 'text-gray-500'
         }`}
       />
     ));
   };
 
   return (
-    <section id="reviews" className="py-20 bg-gradient-to-br from-maroon-50 to-gold-50">
+    <section id="reviews" className="py-20 bg-gradient-to-br from-gray-800 to-gray-900">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <Badge className="bg-maroon-100 text-maroon-800 mb-4">Client Reviews</Badge>
-          <h2 className="text-4xl md:text-5xl font-bold text-maroon-900 mb-6">
+          <Badge className="bg-gray-700 text-gray-200 mb-4">Client Reviews</Badge>
+          <h2 className="text-4xl md:text-5xl font-bold text-gray-100 mb-6">
             What Our Families
-            <span className="block text-gold-600">Say About Us</span>
+            <span className="block text-yellow-400">Say About Us</span>
           </h2>
-          <p className="text-lg text-maroon-700 max-w-3xl mx-auto">
+          <p className="text-lg text-gray-300 max-w-3xl mx-auto">
             Don't just take our word for it. Here's what our satisfied clients have to say about 
             their unforgettable celebrations with Ami Events.
           </p>
@@ -85,22 +84,22 @@ const ReviewsSection = () => {
           {reviews.map((review, index) => (
             <Card 
               key={index}
-              className="bg-white border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 animate-fade-in"
+              className="bg-gray-800 border border-gray-700 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 animate-fade-in"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <CardContent className="p-6">
                 <div className="flex items-center justify-between mb-4">
-                  <Quote className="w-8 h-8 text-gold-500" />
+                  <Quote className="w-8 h-8 text-yellow-400" />
                   <div className="flex space-x-1">
                     {renderStars(review.rating)}
                   </div>
                 </div>
                 
-                <p className="text-maroon-700 mb-6 leading-relaxed italic">
+                <p className="text-gray-300 mb-6 leading-relaxed italic">
                   "{review.review}"
                 </p>
                 
-                <div className="border-t border-gold-200 pt-4">
+                <div className="border-t border-gray-700 pt-4">
                   <div className="flex items-center mb-2">
                     <img 
                       src={review.image} 
@@ -108,8 +107,8 @@ const ReviewsSection = () => {
                       className="w-12 h-12 rounded-full object-cover mr-3"
                     />
                     <div>
-                      <div className="font-semibold text-maroon-900">{review.name}</div>
-                      <div className="text-sm text-gold-600">{review.event}</div>
+                      <div className="font-semibold text-gray-100">{review.name}</div>
+                      <div className="text-sm text-yellow-400">{review.event}</div>
                     </div>
                   </div>
                 </div>
@@ -119,13 +118,13 @@ const ReviewsSection = () => {
         </div>
 
         <div className="text-center mt-12">
-          <div className="bg-white rounded-lg p-8 shadow-lg max-w-2xl mx-auto">
-            <h3 className="text-2xl font-bold text-maroon-900 mb-4">Ready to Create Your Story?</h3>
-            <p className="text-maroon-700 mb-6">
+          <div className="bg-gray-800 rounded-lg p-8 shadow-lg max-w-2xl mx-auto">
+            <h3 className="text-2xl font-bold text-gray-100 mb-4">Ready to Create Your Story?</h3>
+            <p className="text-gray-300 mb-6">
               Join hundreds of satisfied families who trusted us with their most precious moments.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="border-2 border-maroon-300 text-maroon-800 px-6 py-3 rounded-lg hover:bg-maroon-50 transition-all duration-300">
+              <button className="border-2 border-gray-600 text-black-200 px-6 py-3 transition-all duration-300 rounded-3xl bg-yellow-400">
                 View More Reviews
               </button>
             </div>

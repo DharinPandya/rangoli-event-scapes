@@ -1,4 +1,3 @@
-
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -58,13 +57,13 @@ const ServicesSection = () => {
           {services.map((service, index) => (
             <Card 
               key={index} 
-              className="bg-white border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 overflow-hidden"
+              className="bg-white border-0 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 overflow-hidden "
             >
               <div className="relative h-48 overflow-hidden">
                 <img 
                   src={service.image} 
                   alt={service.title}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover rounded-2xl shadow-lg"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
                 <div className="absolute top-4 right-4 text-3xl">{service.icon}</div>
@@ -82,7 +81,7 @@ const ServicesSection = () => {
                 </ul>
                 <Button 
                   variant="outline" 
-                  className="w-full border-maroon-200 text-maroon-800 hover:bg-maroon-50"
+                  className="w-full border-maroon-200 text-maroon-800 hover:bg-maroon-50 rounded-2xl"
                 >
                   Learn More
                 </Button>
@@ -99,47 +98,38 @@ const ServicesSection = () => {
               <img 
                 src="/7.jpg" 
                 alt="Wedding ceremony"
-                className="w-full h-full object-cover rounded-lg shadow-lg"
+                className="w-full h-full object-cover rounded-2xl shadow-lg"
               />
             </div>
             <div>
               <img 
                 src="3.jpg" 
                 alt="Traditional decorations"
-                className="w-full h-48 object-cover rounded-lg shadow-lg"
+                className="w-full h-48 object-cover rounded-2xl shadow-lg"
               />
             </div>
             <div>
               <img 
                 src="4.jpg" 
                 alt="Cultural event"
-                className="w-full h-48 object-cover rounded-lg shadow-lg"
+                className="w-full h-48 object-cover rounded-2xl shadow-lg"
               />
             </div>
             <div>
               <img 
                 src="5.jpg" 
                 alt="Event planning"
-                className="w-full h-48 object-cover rounded-lg shadow-lg"
+                className="w-full h-48 object-cover rounded-2xl shadow-lg"
               />
             </div>
             <div>
               <img 
                 src="6.jpg" 
                 alt="Celebration setup"
-                className="w-full h-48 object-cover rounded-lg shadow-lg"
+                className="w-full h-48 object-cover rounded-2xl shadow-lg"
               />
             </div>
           </div>
-        </div>
-
-        <div className="text-center">
-          <Button 
-            size="lg" 
-            className="bg-gradient-to-r from-maroon-800 to-yellow-600 text-white px-8 py-4 text-lg hover:shadow-lg transition-all duration-300"
-          >
-            Get Custom Quote
-          </Button>
         </div>
       </div>
     </section>

@@ -1,4 +1,3 @@
-
 import { useState } from 'react';
 import { Menu, X, Phone, Mail } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -58,7 +57,7 @@ const Header = () => {
             {/* Logo */}
             <div className="flex items-center space-x-3">
               {/* Tree Logo */}
-              <div className="w-10 h-10 rounded-full flex items-center justify-center">
+              <div className="w-10 h-10 rounded-2xl flex items-center justify-center">
                 <img 
                   src="/2.webp" 
                   alt="Ami Events Logo" 
@@ -81,7 +80,7 @@ const Header = () => {
               ))}
               <Button 
                 onClick={handleGetQuote}
-                className="bg-gradient-to-r from-red-700 to-red-900 hover:from-red-800 hover:to-red-950 text-white px-6 py-2 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+                className="bg-gradient-to-r from-red-700 to-red-900 hover:from-red-800 hover:to-red-950 text-white px-6 py-2 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"
               >
                 Get Quote
               </Button>
@@ -89,7 +88,7 @@ const Header = () => {
 
             {/* Mobile Menu Button */}
             <button
-              className="md:hidden text-red-900 p-2 rounded-lg hover:bg-gray-100 transition-colors"
+              className="md:hidden text-red-900 p-2 rounded-2xl hover:bg-gray-100 transition-colors"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
             >
               {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -112,7 +111,7 @@ const Header = () => {
                 <div className="px-4">
                   <Button 
                     onClick={handleGetQuote}
-                    className="w-full bg-gradient-to-r from-red-700 to-red-900 hover:from-red-800 hover:to-red-950 text-white py-2 rounded-lg shadow-lg transition-all duration-300"
+                    className="w-full bg-gradient-to-r from-red-700 to-red-900 hover:from-red-800 hover:to-red-950 text-white py-2 rounded-2xl shadow-lg transition-all duration-300"
                   >
                     Get Quote
                   </Button>
