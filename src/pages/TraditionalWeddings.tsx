@@ -8,13 +8,44 @@ import { Link } from 'react-router-dom';
 const TraditionalWeddings = () => {
   const features = [
     "Complete Mandap & Stage Design",
-    "Traditional Catering with Authentic Cuisine",
     "Ritual Coordination & Priest Arrangements",
     "Bridal & Groom Preparation Areas",
     "Traditional Music & Entertainment",
     "Photography & Videography",
     "Floral Decorations & Garlands",
     "Wedding Invitation Design"
+  ];
+
+  const packages = [
+    {
+      name: "Haldi Ceremony",
+      price: "₹25000 - ₹1,00,000",
+      features: [
+        "Venue Decoration",
+        "Entry",
+        " Real flowers decoration"
+      ]
+    },
+    {
+      name: "Mehndi Ceremony",
+      price: "₹25,000 - ₹1,00,000",
+      features: [
+        "Complete Mandap Design",
+        "Live Mehndi Artists",
+        "Decoration with Traditional Flowers",
+        
+      ]
+    },
+    {
+      name: "Sangeet Sandhya",
+      price: "₹25,000 - ₹5,00,000",
+      features: [
+        "Custom Mandap & Stage Design",
+        "Anchor and Dj",
+        "Full Event Coverage",
+        "Traditional Dance Performances"
+      ]
+    }
   ];
 
 
