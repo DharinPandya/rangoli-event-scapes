@@ -7,7 +7,7 @@ const ServicesSection = () => {
     {
       title: "Traditional Weddings",
       description: "Complete wedding planning with traditional rituals, mandap decoration, and cultural ceremonies",
-      features: ["Mandap & Stage Design", "Traditional Catering", "Ritual Coordination", "Bridal Makeup"],
+      features: ["Mandap & Stage Design", "Traditional Catering", "Ritual Coordination"],
       icon: "💐",
       color: "bg-gradient-to-br from-red-50 to-red-100",
       image: "8.avif"

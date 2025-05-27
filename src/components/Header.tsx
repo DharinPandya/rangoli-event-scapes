@@ -45,7 +45,7 @@ const Header = () => {
             </div>
           </div>
           <div className="hidden md:block">
-            <span>Creating Magical Moments Since 2010</span>
+            <span>Creating Magical Moments Since 2005</span>
           </div>
         </div>
       </div>

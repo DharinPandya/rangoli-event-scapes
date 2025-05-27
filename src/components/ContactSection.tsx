@@ -143,7 +143,7 @@ const ContactSection = () => {
                 </li>
                 <li className="flex items-center space-x-2">
                   <span className="w-2 h-2 bg-black rounded-full"></span>
-                  <span>2000+ successful events</span>
+                  <span>5000+ successful events</span>
                 </li>
                 <li className="flex items-center space-x-2">
                   <span className="w-2 h-2 bg-black rounded-full"></span>

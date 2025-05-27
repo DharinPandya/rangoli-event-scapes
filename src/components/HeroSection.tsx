@@ -90,14 +90,14 @@ const HeroSection = () => {
             <div className="text-center">
               <div className="flex justify-center items-center mb-2">
                 <Calendar className="w-6 h-6 text-yellow-300 mr-2" />
-                <span className="text-3xl font-bold text-white">2000+</span>
+                <span className="text-3xl font-bold text-white">5000+</span>
               </div>
               <p className="text-yellow-100">Events Organized</p>
             </div>
             <div className="text-center">
               <div className="flex justify-center items-center mb-2">
                 <Users className="w-6 h-6 text-yellow-300 mr-2" />
-                <span className="text-3xl font-bold text-white">17+</span>
+                <span className="text-3xl font-bold text-white">20+</span>
               </div>
               <p className="text-yellow-100">Years Experience</p>
             </div>

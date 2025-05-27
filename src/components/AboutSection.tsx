@@ -61,11 +61,11 @@ const AboutSection = () => {
             {/* Stats */}
             <div className="grid grid-cols-2 gap-6 mb-8">
               <div className="text-center p-4 bg-gradient-warm rounded-lg">
-                <div className="text-3xl font-bold text-maroon-900">2000+</div>
+                <div className="text-3xl font-bold text-maroon-900">5000+</div>
                 <div className="text-maroon-700">Events Organized</div>
               </div>
               <div className="text-center p-4 bg-gradient-warm rounded-lg">
-                <div className="text-3xl font-bold text-maroon-900">17+</div>
+                <div className="text-3xl font-bold text-maroon-900">20+</div>
                 <div className="text-maroon-700">Years Experience</div>
               </div>
             </div>
