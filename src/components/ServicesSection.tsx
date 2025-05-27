@@ -1,6 +1,8 @@
+
 import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import { Link } from 'react-router-dom';
 
 const ServicesSection = () => {
   const services = [
@@ -10,7 +12,8 @@ const ServicesSection = () => {
       features: ["Mandap & Stage Design", "Traditional Catering", "Ritual Coordination"],
       icon: "💐",
       color: "bg-gradient-to-br from-red-50 to-red-100",
-      image: "8.avif"
+      image: "8.avif",
+      link: "/traditional-weddings"
     },
     {
       title: "Family Functions",
@@ -18,7 +21,8 @@ const ServicesSection = () => {
       features: ["Haldi & Mehendi", "Engagement Parties", "Baby Showers", "Anniversary Celebrations"],
       icon: "🎉",
       color: "bg-gradient-to-br from-yellow-50 to-yellow-100",
-      image: "9.jpg"
+      image: "9.jpg",
+      link: "/family-functions"
     },
     {
       title: "Cultural Events",
@@ -26,7 +30,8 @@ const ServicesSection = () => {
       features: ["Diwali Celebrations", "Navratri Events", "Cultural Programs", "Community Gatherings"],
       icon: "🪔",
       color: "bg-gradient-to-br from-orange-50 to-orange-100",
-      image: "10.jpg"
+      image: "10.jpg",
+      link: "/cultural-events"
     },
     {
       title: "Corporate Events",
@@ -34,7 +39,8 @@ const ServicesSection = () => {
       features: ["Launch Events", "Awards Ceremonies", "Cultural Programs", "Team Celebrations"],
       icon: "🏢",
       color: "bg-gradient-to-br from-amber-50 to-amber-100",
-      image: "11.jpg"
+      image: "11.jpg",
+      link: "/corporate-events"
     }
   ];
 
@@ -79,12 +85,14 @@ const ServicesSection = () => {
                     </li>
                   ))}
                 </ul>
-                <Button 
-                  variant="outline" 
-                  className="w-full border-maroon-200 text-maroon-800 hover:bg-maroon-50 rounded-2xl"
-                >
-                  Learn More
-                </Button>
+                <Link to={service.link}>
+                  <Button 
+                    variant="outline" 
+                    className="w-full border-maroon-200 text-maroon-800 hover:bg-maroon-50 rounded-2xl"
+                  >
+                    Learn More
+                  </Button>
+                </Link>
               </CardContent>
             </Card>
           ))}
