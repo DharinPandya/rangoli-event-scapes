@@ -17,23 +17,6 @@ const TraditionalWeddings = () => {
     "Wedding Invitation Design"
   ];
 
-  const packages = [
-    {
-      name: "Basic Wedding Package",
-      price: "₹2,50,000",
-      features: ["Mandap Setup", "Basic Catering (100 guests)", "Photography", "Basic Decorations"]
-    },
-    {
-      name: "Premium Wedding Package", 
-      price: "₹5,00,000",
-      features: ["Luxury Mandap", "Premium Catering (200 guests)", "Professional Photography & Video", "Complete Decorations", "Music System"]
-    },
-    {
-      name: "Royal Wedding Package",
-      price: "₹10,00,000", 
-      features: ["Grand Mandap Design", "Royal Catering (300+ guests)", "Cinematic Documentation", "Designer Decorations", "Live Entertainment", "Guest Accommodation"]
-    }
-  ];
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-red-50 to-yellow-50">
