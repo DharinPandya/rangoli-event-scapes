@@ -69,7 +69,7 @@ const ServicesSection = () => {
                 <img 
                   src={service.image} 
                   alt={service.title}
-                  className="w-full h-full object-cover rounded-2xl shadow-lg"
+                  className="w-full h-full object-cover rounded-t-2xl shadow-lg"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
                 <div className="absolute top-4 right-4 text-3xl">{service.icon}</div>
